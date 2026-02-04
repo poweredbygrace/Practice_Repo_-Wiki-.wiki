@@ -167,13 +167,13 @@ Integrate FCM for real-time notifications on ticket events. Implement manager da
 ## Tools
 
 ### Project Management
-- **Jira Board:** https://wond3r.atlassian.net/jira/software/projects/ITS/boards/34/timeline
+- **Jira Board:** https://atlassian.net/jira/software/projects/
 
 ### Database
-- **MongoDB Atlas:** mongodb+srv://xxdb_user:xx@wond3r.ffwy0co.mongodb.net/?appName=Wond3r
+- **MongoDB Atlas:** mongodb+srv://xxdb_user:xx@wond3r******
 
 ### Version Control
-- **GitHub Repository:** https://github.com/bsa-13/ITTick-Wonder3
+- **GitHub Repository:** https://github.com/
 
 ### Hosting
 - **Backend Server:** Ktor application hosted on AWS Lightsail with Node.js runtime
