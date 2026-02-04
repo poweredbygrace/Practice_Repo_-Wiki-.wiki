@@ -164,6 +164,11 @@ Integrate FCM for real-time notifications on ticket events. Implement manager da
 - **Next Steps:** Complete testing and prepare for deployment configuration
 - **Challenges:** AWS Lightsail deployment setup and SSL certificate configuration, learning curve with security best practices
 
+## Reference Image
+
+![My Image](doc/what-is-mobile-ticketing.jpg)
+
+
 ## Tools
 
 ### Project Management
